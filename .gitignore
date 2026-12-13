@@ -1,0 +1,48 @@
+
+git_backup/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Model weights
+*.pth
+*.pt
+*.ckpt
+
+# Training checkpoints
+checkpoints/
+checkpoints1/
+
+#Images
+test/
+train/
+val/
+
+# Generated outputs
+detected_words/
+detected_words1/
+trocr_output/
+trocr_finetuned/
+
+# Duplicate archives
+*.zip
+
+# Unnecessary training logs
+training_log.txt
+*_results_detailed.csv
+metrics_summary.csv
+
+# Frontend
+frontend/
+
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+
+# Jupyter temporary files
+*.ipynb_checkpoints
+
+# Generated validation files
+val_predictions.csv
+val_results_detailed*.csv
